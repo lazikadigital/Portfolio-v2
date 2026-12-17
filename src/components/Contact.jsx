@@ -63,7 +63,7 @@ const Contact = () => {
               <LocationIcon className="contact-icon" />
               <p className="text-md sm:text-lg">Location:</p>
             </div>
-            <p className="text-md sm:text-lg"> Chicago, United States</p>
+            <p className="text-md sm:text-lg"> Austin, United States</p>
           </li>
           <li className="contact-entry">
             <div className="flex justify-between">
