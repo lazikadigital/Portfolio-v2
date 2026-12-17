@@ -1,15 +1,15 @@
-import HtmlIcon from "../icons/Html";
-import CssIcon from "../icons/Css";
 import JsIcon from "../icons/Js";
 import ReactIcon from "../icons/React";
 import ReduxIcon from "../icons/Redux";
 import NodeIcon from "../icons/Node";
 import TailwindIcon from "../icons/Tailwind";
 import MuiIcon from "../icons/Mui";
-import CsharpIcon from "../icons/Csharp";
 import MongoIcon from "../icons/Mongo";
 import SqlIcon from "../icons/Sql";
 import GitIcon from "../icons/Git";
+import CppIcon from "../icons/Cpp";
+import PythonIcon from "../icons/PythonIcon";
+import TypescriptIconIcon from "../icons/TypescriptIcon";
 
 const About = () => {
   return (
@@ -32,13 +32,13 @@ const About = () => {
         <p>Below are some of the tools I use in my work.</p>
       </div>
       <div className="icons-container">
-        <HtmlIcon className="skill-icon" />
-        <CssIcon className="skill-icon" />
+        <PythonIcon className="skill-icon" />
+        <TypescriptIconIcon className="skill-icon" />
         <JsIcon className="skill-icon" />
         <ReactIcon className="skill-icon" />
         <ReduxIcon className="skill-icon" />
         <NodeIcon className="skill-icon" />
-        <CsharpIcon className="skill-icon" />
+        <CppIcon className="skill-icon" />
         <TailwindIcon className="skill-icon" />
         <MuiIcon className="skill-icon" />
         <MongoIcon className="skill-icon" />

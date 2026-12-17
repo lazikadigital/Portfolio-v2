@@ -1,6 +1,6 @@
 import eCommerce from "../img/e-commerce.png";
 import maxCarriers from "../img/max-carriers.jpg";
-import jobTracker from "../img/job-tracker.png";
+import dynex from '../img/dynex.png'
 
 const Portfolio = () => {
   return (
@@ -48,15 +48,15 @@ const Portfolio = () => {
         </div>
         <div className="portfolio-item">
           <img
-            src={jobTracker}
-            alt="job application tracker"
+            src={dynex}
+            alt="DynexLab interactive simulator"
             className="rounded-t mb-2 object-cover"
           />
           <h3 className="text-xl text-black font-semibold">
-            Application Tracker
+            DynexLab Interactive Simulator
           </h3>
           <a
-            href="https://job-application-tracker-741af.web.app/"
+            href="https://dynexlab.net"
             target="_blank"
             className="text-lg p-2"
             rel="noreferrer"
